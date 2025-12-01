@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <video autoplay loop muted playsinline id="video-background">
+        <source src="videos/background-loop.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <header id="hero">
+
+        <nav class="navbar">
+            <span class="logo">My Portfolio</span>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-expanded="false" id="menu-button">☰</button>
+        </nav>
+
+        <div class="hero-content">
+            <img src="images/photo.jpg" id="photo">
+            <h1>Sirista Maharjan</h1>
+            <p>Frontend Developer & UI/UX Enthusiast</p>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is <strong>Sirista Maharjan</strong>.  
+                I am learning web development and enjoy creating simple and clean websites.
+                I am interested in frontend development and UI design.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript (Basics)</li>
+                <li>UI/UX Design (Beginners)</li>
+                <li>Git & GitHub (Basics)</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div>
+                <h3>1. Portfolio Website</h3>
+                <p>A basic website that shows my details, projects, and contact information.</p>
+            </div>
+
+            <div>
+                <h3>2. Weather App</h3>
+                <p>A small project that shows weather information.</p>
+            </div>
+
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can contact me using the form below:</p>
+
+            <form id="contact-form">
+                <label>Your Name</label><br>
+                <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+                <label>Your Email</label><br>
+                <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+                <label>Your Message</label><br>
+                <textarea id="message" placeholder="Write your message"></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+
+            <div id="form-feedback"></div>
+        </section>
+
+    </main>
+
+    <footer>© 2025 Sirista Maharjan</footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
